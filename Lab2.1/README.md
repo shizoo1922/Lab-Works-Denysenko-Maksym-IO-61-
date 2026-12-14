@@ -1,4 +1,4 @@
-[IO-61_Denysenko_Lab2,1.c](https://github.com/user-attachments/files/35463817/IO-61_Denysenko_Lab2.1.c)
+[Denysenko_IO-61_Lab4.c]
 #include <stdio.h>
 
 #define MAX 100
